@@ -1,0 +1,12 @@
+*
+!package.json
+!package-lock.json
+!index.html
+!*.jsx
+!style.css
+!vite.config.js
+!requirements.txt
+!backend
+backend/__pycache__
+!backend/*.py
+!backend/schema.sql

@@ -1,0 +1,48 @@
+
+> build
+> vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 2247 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                     0.67 kB │ gzip:   0.45 kB
+dist/assets-static/inter-vietnamese-wght-normal-DKY3fCyw.woff2      9.33 kB
+dist/assets-static/inter-greek-ext-wght-normal-C3crNfvN.woff2      10.53 kB
+dist/assets-static/inter-cyrillic-wght-normal-D0yUc97B.woff2       18.08 kB
+dist/assets-static/inter-greek-wght-normal-BtSaepdR.woff2          18.30 kB
+dist/assets-static/inter-cyrillic-ext-wght-normal-BG0jYTdU.woff2   25.00 kB
+dist/assets-static/inter-latin-wght-normal-CPo4TwZS.woff2          46.62 kB
+dist/assets-static/inter-latin-ext-wght-normal-DZcvxkTI.woff2      81.76 kB
+dist/assets-static/inter-extra-wght-normal-CwWlnjR_.woff2         106.08 kB
+dist/assets-static/index-DAfrhKR1.css                              16.32 kB │ gzip:   5.76 kB
+dist/assets-static/index-BE7Zwyej.js                              266.75 kB │ gzip:  85.39 kB
+dist/assets-static/three.module-vI4C_qi8.js                       532.81 kB │ gzip: 131.35 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/lucide-react/dist/esm/context.mjs" may not be preserved when bundling.
+   ╭─[ node_modules/lucide-react/dist/esm/context.mjs:2:1 ]
+   │
+ 2 │ "use client";
+   │ ──────┬──────  
+   │       ╰──────── module level directive may not be preserved
+   │ 
+   │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+───╯
+
+[MODULE_LEVEL_DIRECTIVE] The semantics of the module level directive "use client" in "node_modules/lucide-react/dist/esm/Icon.mjs" may not be preserved when bundling.
+   ╭─[ node_modules/lucide-react/dist/esm/Icon.mjs:2:1 ]
+   │
+ 2 │ "use client";
+   │ ──────┬──────  
+   │       ╰──────── module level directive may not be preserved
+   │ 
+   │ Help: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+───╯
+
+✓ built in 1.59s

@@ -1,0 +1,101 @@
+INFO:     Started server process [44972]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62398 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62398 - "GET /assets-static/index-Doh3O2Uo.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62400 - "GET /assets-static/index-Dqy-ViGH.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62400 - "GET /assets-static/inter-latin-wght-normal-CPo4TwZS.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62398 - "GET /assets-static/three.module-vI4C_qi8.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/index-Doh3O2Uo.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62413 - "GET /assets-static/index-Dqy-ViGH.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/mode HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/inter-latin-wght-normal-CPo4TwZS.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "POST /api/v1/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/index-Doh3O2Uo.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62413 - "GET /assets-static/index-Dqy-ViGH.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/inter-latin-wght-normal-CPo4TwZS.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /reviews/new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/index-Doh3O2Uo.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62420 - "GET /assets-static/index-Dqy-ViGH.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/inter-latin-wght-normal-CPo4TwZS.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/inter-extra-wght-normal-CwWlnjR_.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62412 - "GET /reviews/dd5859548fc7407da0672b77f47f0040 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/index-Doh3O2Uo.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62420 - "GET /assets-static/index-Dqy-ViGH.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62420 - "GET /assets-static/inter-latin-wght-normal-CPo4TwZS.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/reviews/dd5859548fc7407da0672b77f47f0040 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/reviews/dd5859548fc7407da0672b77f47f0040/file/media HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/reviews/dd5859548fc7407da0672b77f47f0040 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /assets-static/index-Doh3O2Uo.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62420 - "GET /assets-static/index-Dqy-ViGH.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62420 - "GET /assets-static/inter-latin-wght-normal-CPo4TwZS.woff2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/reviews?offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62412 - "GET /api/v1/audit?offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62438 - "POST /api/v1/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "POST /api/v1/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "POST /api/v1/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/8215c36beb5a4a3d8849c112926a7c5e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/8215c36beb5a4a3d8849c112926a7c5e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/8215c36beb5a4a3d8849c112926a7c5e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/8215c36beb5a4a3d8849c112926a7c5e HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5320928161684ae39125e2eba86b95a6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5320928161684ae39125e2eba86b95a6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5320928161684ae39125e2eba86b95a6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/5320928161684ae39125e2eba86b95a6 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews/5320928161684ae39125e2eba86b95a6/actions HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/5320928161684ae39125e2eba86b95a6/actions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/5320928161684ae39125e2eba86b95a6/actions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/5320928161684ae39125e2eba86b95a6/actions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5320928161684ae39125e2eba86b95a6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/5320928161684ae39125e2eba86b95a6/actions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5320928161684ae39125e2eba86b95a6/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/0a4e6bd948e14ad3ac82df0b07520d7a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/0a4e6bd948e14ad3ac82df0b07520d7a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/0a4e6bd948e14ad3ac82df0b07520d7a HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/941988f9ed7c4ee8a84193272ca83d5f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/941988f9ed7c4ee8a84193272ca83d5f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/941988f9ed7c4ee8a84193272ca83d5f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/941988f9ed7c4ee8a84193272ca83d5f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/941988f9ed7c4ee8a84193272ca83d5f HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f/actions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f/actions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/ab06002bdbb448d0af47f055dea5b33f/actions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/df0afc92b3c64565ba29255debfccee0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/df0afc92b3c64565ba29255debfccee0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/df0afc92b3c64565ba29255debfccee0/actions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ca36ded5c3ce478ab35c7ffe13f3ab93 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ca36ded5c3ce478ab35c7ffe13f3ab93 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ca36ded5c3ce478ab35c7ffe13f3ab93 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/ca36ded5c3ce478ab35c7ffe13f3ab93 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/ca36ded5c3ce478ab35c7ffe13f3ab93 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/bac57d6e8254432b9441ab257c51632a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/bac57d6e8254432b9441ab257c51632a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/bac57d6e8254432b9441ab257c51632a HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62443 - "GET /api/v1/reviews/bac57d6e8254432b9441ab257c51632a HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62438 - "POST /api/v1/reviews HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5564f37a89b14b53bdbac7e8a83815ec HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "GET /api/v1/reviews/5564f37a89b14b53bdbac7e8a83815ec HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/5564f37a89b14b53bdbac7e8a83815ec/actions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:62440 - "POST /api/v1/reviews/5564f37a89b14b53bdbac7e8a83815ec/actions HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:62440 - "GET /api/v1/audit HTTP/1.1" 200 OK
